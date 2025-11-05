@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "183341120679",
+    "project_id": "crudtutorial-3f0ad",
+    "storage_bucket": "crudtutorial-3f0ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:183341120679:android:5f8b45ac9ae8e034fe6f82",
+        "android_client_info": {
+          "package_name": "com.example.sqlitewithflutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDO0xXTPQFLlWMa5FMJJQZfJIO6_rsCUGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
